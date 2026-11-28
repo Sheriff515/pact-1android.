@@ -51,12 +51,14 @@ class BlockActivity : ComponentActivity() {
                     BlockScreen(
                         kind = args.kind, target = args.target, label = args.label, reason = args.reason,
                         onHome = { goHome() },
-                        onOpenOverride = {
-                            startActivity(Intent(this, MainActivity::class.java)
-                                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
-                                .putExtra(MainActivity.EXTRA_OPEN_OVERRIDE, true))
-                            finish()
-                        },
+                       onOpenOverride = {
+    startActivity(
+        Intent(this@BlockActivity, MainActivity::class.java)
+            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+            .putExtra(MainActivity.EXTRA_OPEN_OVERRIDE, true)
+    )
+    finish()
+},
                         onLaunchApp = { pkg ->
                             packageManager.getLaunchIntentForPackage(pkg)?.let { startActivity(it) }
                             finish()
