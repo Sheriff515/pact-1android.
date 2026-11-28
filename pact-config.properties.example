@@ -1,0 +1,5 @@
+# OPTIONAL. Copy this file to "pact-config.properties" and fill in to enable Google sign-in,
+# email sign-in with password reset, and cloud backup. Leave everything out to run fully offline.
+FIREBASE_API_KEY=
+FIREBASE_PROJECT_ID=
+GOOGLE_WEB_CLIENT_ID=

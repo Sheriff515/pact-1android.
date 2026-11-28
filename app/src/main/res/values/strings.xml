@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PACT</string>
+    <string name="accessibility_description">PACT uses this service to see which app or browser page is open so it can block apps during your focus schedules, enforce approved-website browsing, and (if you turn it on) check the screen on your device for explicit images. Nothing from the screen leaves your phone.</string>
+</resources>
